@@ -26,3 +26,23 @@ pip install -r MCP1\requirements.txt
 python MCP1\server.py
 python MCP1\client.py
 ```
+
+## Run MCP2
+
+Install the Gemini dependencies, copy the environment template, and add your API key:
+
+```powershell
+pip install -r MCP2\requirements.txt
+copy MCP2\.env.example MCP2\.env
+python MCP2\gemini_client.py
+```
+
+## Run MCP3
+
+Install the advanced example dependencies and start the Gemini student assistant:
+
+```powershell
+pip install -r MCP3\requirements.txt
+copy MCP3\.env.example MCP3\.env
+python MCP3\gemini_client.py
+```
