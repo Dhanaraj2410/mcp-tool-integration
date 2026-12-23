@@ -4,25 +4,25 @@ Examples for integrating Python MCP tools with local and Gemini-powered clients.
 
 ## Projects
 
-- **MCP1**: Minimal MCP server and local client demonstration.
-- **MCP2**: Gemini function-calling client backed by MCP tools.
-- **MCP3**: Advanced student assistant with MCP student, marks, and grade tools.
+- [MCP1](MCP1/README.md): Minimal MCP server and local client demonstration.
+- [MCP2](MCP2/README.md): Gemini function-calling client backed by MCP tools.
+- [MCP3](MCP3/README.md): Advanced student assistant with MCP student, marks, and grade tools.
 
 ## Setup
 
-Create a virtual environment and install dependencies for the project you want to run.
+Create a virtual environment and install the dependencies for the project you want to run.
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
+pip install -r MCP1\requirements.txt
 ```
 
 ## Run MCP1
 
-Install the dependencies and run the server and client from separate terminals:
+Start the MCP server and local client from separate terminals:
 
 ```powershell
-pip install -r MCP1\requirements.txt
 python MCP1\server.py
 python MCP1\client.py
 ```
