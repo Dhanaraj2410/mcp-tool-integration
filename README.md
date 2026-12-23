@@ -16,3 +16,13 @@ Create a virtual environment and install dependencies for the project you want t
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
+
+## Run MCP1
+
+Install the dependencies and run the server and client from separate terminals:
+
+```powershell
+pip install -r MCP1\requirements.txt
+python MCP1\server.py
+python MCP1\client.py
+```
